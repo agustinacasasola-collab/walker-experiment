@@ -1,0 +1,9 @@
+# Large data files — not tracked by git (exceed GitHub's 100 MB limit).
+# See README for instructions on how to regenerate them.
+data/propagated_catalog.csv
+data/propagated_walker53.csv
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
